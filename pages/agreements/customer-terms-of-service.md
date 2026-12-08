@@ -13,6 +13,7 @@ tags:
 Applicable to customers on the Free, Team, or Business plan.
 
 :::
+---
 These Customer Terms of Service (the "Customer Terms") describe your rights and responsibilities when accessing and using the Retool Platform (as defined below). These Customer Terms also apply if you purchase any expert services that we offer to help our customers launch, accelerate or optimize their use of the Retool Platform ("Expert Services"). Please read these Customer Terms carefully. If you are a Customer (defined below), these Customer Terms govern your access and use of the Retool Platform and any Expert Services you receive from us. If you are an individual that a Customer is inviting to use the Retool Platform, the [User Terms of Service](https://docs.retool.com/legal/user-terms-of-service) (the "User Terms") govern your access and use of the Retool Platform.
 
 ## WHAT IS THE RETOOL PLATFORM?
@@ -63,7 +64,7 @@ We may share information about our future product plans because we like transpar
 
 ### Choosing to be a Beta Tester
 
-Occasionally, we look for beta testers to help us test our new features. These features will be identified as "beta" or "pre-release," or words or phrases with similar meanings (each, a "Trial or Beta Product"). Trial or Beta Products may not be ready for prime time so they are made available "as is," and any warranties or contractual commitments we make for other Retool Platform do not apply. Should Customer encounter any faults with our Trial or Beta Products, we would love to hear about them; our primary reason for running any beta programs is to iron out issues before making a new feature widely available.
+Your use of Beta Services is governed by the terms located at [https://docs.retool.com/legal/beta-terms](https://docs.retool.com/legal/beta-terms) as in effect on the Effective Date and updated from time to time (the "Beta Terms"), which are incorporated herein by reference. "Beta Services" means features, functionality, or services of the Retool Platform that Retool designates as beta, preview, early access, experimental, or by a similar designation, as further described in the Beta Terms. Notwithstanding anything to the contrary in this Agreement, in the event of any conflict or inconsistency between the Beta Terms and this Agreement with respect to Beta Services, the Beta Terms will prevail.
 
 ### Feedback is Welcome
 
@@ -133,7 +134,7 @@ Some Retool Platform subscription plans may include a limited quantity of credit
 
 Customer isn't the only one with responsibilities; we have some, too. We will (a) make the Retool Platform available to Customer and its Authorized Users as described in the Contract; and (b) not use or process Customer Data for any purpose without Customer's prior written instructions; provided, however, that "prior written instructions" will be deemed to include use of the Retool Platform by and on behalf of Authorized Users in connection with the Retool Platform and any processing related to such use or otherwise necessary for the performance of the Contract.
 
-Be assured that the Retool Platform will perform materially in accordance with our then-current Documentation, except we are not responsible for (a) issues caused by the misuse of or unauthorized modifications made to the Retool Platform; (b) deprecated versions of the Retool Platform; or (c) Trial or Beta Products. For any breach of a warranty in this section, Customer's exclusive remedies are those described in the sections titled "Termination for Cause" and "Effect of Termination".
+Be assured that the Retool Platform will perform materially in accordance with our then-current Documentation, except we are not responsible for (a) issues caused by the misuse of or unauthorized modifications made to the Retool Platform; or (b) deprecated versions of the Retool Platform. For any breach of a warranty in this section, Customer's exclusive remedies are those described in the sections titled "Termination for Cause" and "Effect of Termination".
 
 ### Keeping the Retool Platform Available
 
@@ -190,7 +191,7 @@ During the term of a subscription, Customer will be permitted to export Customer
 ## REPRESENTATIONS; DISCLAIMER OF WARRANTIES
 
 Customer represents and warrants that it has validly entered into the Contract and has the legal power to do so. Customer further represents and warrants that it is responsible for the conduct of its Authorized Users and their compliance with the terms of this Contract and the User Terms.
-EXCEPT AS EXPRESSLY PROVIDED FOR HEREIN, THE RETOOL PLATFORM AND ALL RELATED COMPONENTS AND INFORMATION ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT ANY WARRANTIES OF ANY KIND, AND RETOOL EXPRESSLY DISCLAIMS ANY AND ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, TITLE, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. CUSTOMER UNDERSTANDS THAT ITS PARTICULAR CONFIGURATIONS OF, AND INTEGRATIONS WITH, ITS CUSTOM APPS MAY IMPACT LATENCY, AVAILABILITY, OPTIMIZATION AND PERFORMANCE. CUSTOMER ACKNOWLEDGES THAT RETOOL DOES NOT WARRANT THAT THE RETOOL PLATFORM WILL BE UNINTERRUPTED, TIMELY, STABLE, SECURE, OR ERROR FREE. EACH PARTY DISCLAIMS ALL LIABILITY AND INDEMNIFICATION OBLIGATIONS FOR ANY HARM OR DAMAGES CAUSED BY ANY BETA OR TRIAL PRODUCTS. NOTWITHSTANDING ANYTHING TO THE CONTRARY IN THE AGREEMENT, CUSTOMER ACKNOWLEDGES AND AGREES THAT THE BETA AND TRIAL PRODUCTS ARE PROVIDED "AS-IS" WITH RESPECT TO ITS PERFORMANCE, SPEED, FUNCTIONALITY, SUPPORT, AND AVAILABILITY.
+EXCEPT AS EXPRESSLY PROVIDED FOR HEREIN, THE RETOOL PLATFORM AND ALL RELATED COMPONENTS AND INFORMATION ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT ANY WARRANTIES OF ANY KIND, AND RETOOL EXPRESSLY DISCLAIMS ANY AND ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, TITLE, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. CUSTOMER UNDERSTANDS THAT ITS PARTICULAR CONFIGURATIONS OF, AND INTEGRATIONS WITH, ITS CUSTOM APPS MAY IMPACT LATENCY, AVAILABILITY, OPTIMIZATION AND PERFORMANCE. CUSTOMER ACKNOWLEDGES THAT RETOOL DOES NOT WARRANT THAT THE RETOOL PLATFORM WILL BE UNINTERRUPTED, TIMELY, STABLE, SECURE, OR ERROR FREE. 
 
 ## LIMITATION OF LIABILITY
 
@@ -275,3 +276,4 @@ The Contract, and any disputes arising out of or related hereto, will be governe
 
 The Contract, including these Customer Terms and all referenced pages and Order Forms, if applicable, constitutes the entire agreement between the parties and supersedes all prior and contemporaneous agreements, proposals or representations, written or oral, concerning its subject matter. Without limiting the foregoing, the Contract supersedes the terms of any online agreement electronically accepted by Customer, Authorized Personnel or any Users. However, to the extent of any conflict or inconsistency between the provisions in these Customer Terms and any other documents or pages referenced in these Customer Terms, the following order of precedence will apply: (1) the terms of any Order Form (if any), (2) the portions of the [Customer-Specific Supplement](https://docs.retool.com/page/customer-specific-supplement) that apply to Customer (if any), (3) the Customer Terms and (4) finally any other documents or pages referenced in the Terms. Notwithstanding any language to the contrary therein, no terms or conditions stated in a Customer purchase order, vendor onboarding process or web portal, or any other Customer order documentation (excluding Order Forms) will be incorporated into or form any part of the Contract, and all such terms or conditions will be null and void.
 
+<img width="468" height="644" alt="image" src="https://github.com/user-attachments/assets/a66dc76f-56d3-43bc-855d-05d0d20eed91" />
