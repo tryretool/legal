@@ -26,7 +26,7 @@ This Master Subscription Agreement (“**Agreement**”) is entered into by and 
 
 “**Customer Data**” means data, files, and other materials that Customer or an Authorized User uploads, submits, or makes available to the Retool Platform, either directly or indirectly, including through Custom Apps and Non-Retool Services, to be processed on Customer’s behalf.
 
-“**Documentation**” means Retool’s online user guides, and policies, as updated from time to time, accessible via <https://docs.retool.com/docs> or such successor site.
+“**Documentation**” means Retool’s online user guides, and policies, as updated from time to time, accessible via [https://docs.retool.com/docs](https://docs.retool.com/docs) or such successor site.
 
 “**Effective Date**” means the earlier of (a) the date of the last signature on the first Order Form that references this Agreement; or (b) the date Customer or any Authorized User first accesses or uses the Retool Platform or any Expert Services.
 
